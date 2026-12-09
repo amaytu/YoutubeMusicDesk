@@ -94,7 +94,7 @@
 </script>
 
 
-<div class="now">
+<div class="now" class:with-side={tab === "queue" || tab === "upnext" || tab === "lyrics"}>
   <div class="backdrop" aria-hidden="true">
     {#each bg.layers as l (l.id)}
       <img src={l.url} alt="" decoding="async" class:in={l.id === bg.shown} onload={() => bg.loaded(l.id)} onerror={() => bg.failed(l.id)} />
@@ -614,6 +614,13 @@
     }
     .volume {
       display: none;
+    }
+    /* com letra/fila aberta: capa um pouco maior (o painel sobe para dar espaço) */
+    .with-side .art {
+      width: 104px;
+    }
+    .with-side .side {
+      bottom: 238px;
     }
   }
   /* janela bem estreita (tamanho de celular) */

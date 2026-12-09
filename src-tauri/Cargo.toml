@@ -1,6 +1,6 @@
 [package]
 name = "youtube-music-desk"
-version = "1.0.8"
+version = "1.0.9"
 description = "Cliente desktop leve para o YouTube Music (Tauri + WebView2)"
 authors = ["amaytu"]
 license = "MIT"
